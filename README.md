@@ -2,12 +2,12 @@
 
 ## Librerías Outpace Engine 1.5.1 para Kodi
 ## Addon para Kodi 20-21:
-- plugin.outpace.remod
+- plugin.outpace.remod 
+	- Versión: 26.12.21.8
+	- Código Downloader: 1448718
 ## Compatibilidad:
 - Windows:
 	- x64_x86
 - Android/ATV:
 	- armeabi-v7a
     - arm64-v8a
-## Código Downloader addon:
-- 1448718
