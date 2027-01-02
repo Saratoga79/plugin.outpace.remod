@@ -8,8 +8,8 @@ Proyecto Oficial Outpace Engine: https://github.com/outpace-stream/outpace-engin
 
 ## Addon para Kodi 20-21:
 - plugin.outpace.remod 
-	- Versión: 26.12.26.6
-	- Código Downloader: 8187886
+	- Versión: 27.01.02.1
+	- Código Downloader: 7683135
 	
 ## Compatibilidad:
 - Windows:
